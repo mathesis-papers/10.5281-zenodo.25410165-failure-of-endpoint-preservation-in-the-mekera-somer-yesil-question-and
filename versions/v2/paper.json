@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 69843,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "f1c40645221e358905f0dbca2790bddb10c4f38ed5c34f936b4f7fe5617e5ada",
+      "sha256": "f1c40645221e358905f0dbca2790bddb10c4f38ed5c34f936b4f7fe5617e5ada"
+    },
+    "source": {
+      "bytes": 9988,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "3ab753b253f3a5a87073a5399c75400bbbf7d9ea7bea160426a3d5945e6ffce0",
+      "sha256": "3ab753b253f3a5a87073a5399c75400bbbf7d9ea7bea160426a3d5945e6ffce0"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the open endpoint question of Mekera, Somer and Yeşil (arXiv:2608.09243v2, §7, final paragraph) in the negative by giving an eight-element matrix monoid whose ordinary sink gains an outgoing arc in the annihilator digraph. Its opposite gives the corresponding source failure. For semisimple Artinian rings, the annihilator and ordinary digraphs coincide exactly for a division ring, a product of two division rings, or a single 2×2 matrix ring over a division ring. The extended zero-divisor digraph is contained in the annihilator digraph exactly when every matrix factor has size at most two and at most one has size two.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "8f33ecc8d0f97b418e0e7b6d73581882b07ad032",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraEndpointPreservationRefutation.lean#L201-L206"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 69843,
+      "sha256": "f1c40645221e358905f0dbca2790bddb10c4f38ed5c34f936b4f7fe5617e5ada",
+      "url": "/api/v1/collected-papers/mekera-somer-yesil-endpoint-preservation/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T10:58:47.884508108Z",
+    "record": "mekera-somer-yesil-endpoint-preservation",
+    "repository_name": "10.5281-zenodo.25410165-failure-of-endpoint-preservation-in-the-mekera-somer-yesil-question-and",
+    "source": {
+      "bytes": 9988,
+      "sha256": "3ab753b253f3a5a87073a5399c75400bbbf7d9ea7bea160426a3d5945e6ffce0",
+      "url": "/api/v1/collected-papers/mekera-somer-yesil-endpoint-preservation/files/source?version=2"
+    },
+    "title": "Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T10:58:47.884508108Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "mekera-somer-yesil-endpoint-preservation"
+  }
+}

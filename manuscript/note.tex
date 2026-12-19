@@ -1,0 +1,298 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Failure of endpoint preservation in the Mekera--Somer--Ye\c{s}il question and annihilator digraphs of semisimple rings},pdfauthor={Haobo Ma and Wenlin Zhang},pdfsubject={Zero-divisor digraphs, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Failure of endpoint preservation in the\\Mekera--Somer--Ye\c{s}il question and annihilator\\digraphs of semisimple rings}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{16 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the open endpoint question of Mekera, Somer and Ye\c{s}il
+(arXiv:2608.09243v2, \S7, final paragraph) in the negative by giving an
+eight-element matrix monoid whose ordinary sink gains an outgoing arc in the
+annihilator digraph. Its opposite gives the corresponding source failure.
+For semisimple Artinian rings, the annihilator and ordinary digraphs coincide
+exactly for a division ring, a product of two division rings, or a single
+$2\times2$ matrix ring over a division ring. The extended zero-divisor
+digraph is contained in the annihilator digraph exactly when every matrix
+factor has size at most two and at most one has size two.
+\end{abstract}
+
+\section{Two digraphs and their endpoints}
+Let $S$ be a semigroup with absorbing zero. Write $Z(S)$ for the elements
+with a nonzero left or right annihilator. Both digraphs below have vertex set
+$Z(S)\setminus\{0\}$. For distinct vertices $X,Y$, the ordinary zero-divisor
+digraph $\Gamma(S)$ has an arc $X\to Y$ if $XY=0$. The annihilator digraph
+$\mathrm{AG}(S)$ has that arc if some $T\in S$ satisfies either
+\[
+  TXY=0,\qquad TX\ne0,\quad TY\ne0;
+  \qquad\text{or}\qquad
+  XYT=0,\qquad XT\ne0,\quad YT\ne0.
+\]
+These are Definitions 2.1 and 4.1 of \cite{msy}. A sink has an incoming arc
+but no outgoing arc; a source has an outgoing arc but no incoming arc.
+Mekera, Somer and Ye\c{s}il prove endpoint preservation when passing from
+$\Gamma(S)$ to the \emph{extended} zero-divisor digraph \cite[Theorem~3.3]{msy}.
+They ask whether sinks and sources remain endpoints in $\mathrm{AG}(S)$
+when $Z(S)\ne S$ \cite[\S7, final paragraph]{msy}. An annihilator witness can
+kill a nonzero product without killing either factor. We use this to give
+both counterexamples.
+
+\section{An eight-element counterexample}
+\begin{theorem}\label{thm:main}
+There is an eight-element monoid $S$ with zero and $Z(S)\ne S$ in which a
+sink of $\Gamma(S)$ is neither a sink nor a source of $\mathrm{AG}(S)$.
+There is also such a monoid in which a source of $\Gamma(S)$ is neither a
+sink nor a source of $\mathrm{AG}(S)$.
+\end{theorem}
+
+\begin{proof}
+Let $E_{ij}$ denote a $3\times3$ matrix unit over $\mathbb F_2$, with indices
+$1,2,3$. In addition to the zero matrix and identity $I$, take
+\[
+x=E_{11}+E_{22},\quad y=E_{23}+E_{33},\quad t=E_{11}+E_{13},\quad
+a=E_{23},\quad b=E_{13},\quad c=E_{11}.
+\]
+The eight matrices are distinct by their supports. Multiplying the units by
+$E_{ij}E_{kl}=\delta_{jk}E_{il}$ gives the table below, with the row factor on
+the left. The zero and identity rows and columns follow from their definitions.
+Closure gives a monoid $S$ with zero, with associativity inherited from matrix
+multiplication. The identity is not a zero divisor.
+\[
+\begin{array}{c|cccccc}
+\cdot&x&y&t&a&b&c\\\hline
+x&x&a&t&a&b&c\\
+y&0&y&0&0&0&0\\
+t&c&b&t&0&b&c\\
+a&0&a&0&0&0&0\\
+b&0&b&0&0&0&0\\
+c&c&0&t&0&b&c
+\end{array}
+\]
+The product $yx=0$ makes $x$ and $y$ vertices and gives $y\to x$ in
+$\Gamma(S)$. The $x$ row has no zero entry except in the omitted zero column,
+so $x$ is a sink. The identity $I$ witnesses $y\to x$ in $\mathrm{AG}(S)$.
+In the other direction $xy=a$, and $ta=0$, $tx=c\ne0$, $ty=b\ne0$, so $t$
+witnesses $x\to y$ in $\mathrm{AG}(S)$. Thus $x$ has both an incoming and an
+outgoing arc there.
+
+Passing to the opposite semigroup reverses both digraphs
+\cite[Proposition~4.3]{msy}. In $S^{\mathrm{op}}$ write the same elements
+with product $u*v=vu$. The left and right annihilators are exchanged, so
+the vertices are the same and the ordinary arcs reverse. A left witness
+for $u\to v$ in $S$ becomes a
+right witness for $v\to u$ in $S^{\mathrm{op}}$: $(v*u)*T=Tuv=0$,
+$v*T=Tv\ne0$ and $u*T=Tu\ne0$. Applying the same argument in reverse,
+and interchanging left and right, shows that all annihilator arcs reverse.
+Consequently $x$ is a source in $\Gamma(S^{\mathrm{op}})$ and has both
+incident directions in $\mathrm{AG}(S^{\mathrm{op}})$. The identity is again
+not a zero divisor.
+\end{proof}
+
+\section{Full matrix rings}
+The same paragraph in \cite[\S7]{msy} asks when the ordinary and annihilator
+digraphs of a full matrix ring agree and how to express annihilator adjacency
+in terms of ranks. Both questions can be answered by looking at the images
+and row spaces of the two factors and their product.
+Mekera, Somer and Ye\c{s}il give strict-inclusion witnesses in binary upper
+triangular matrices \cite[Remark~4.5 and Example~6.5]{msy}. Their
+matrix-unit identities also give strict inclusion in $M_n(F)$ over every
+field for $n\ge3$ by using the same entries and padding with zeros. We give
+the equality cases and an arc criterion.
+
+\begin{proposition}\label{prop:ranks}
+Let $F$ be a field and $X,Y$ distinct nonzero singular $n\times n$ matrices
+over $F$. Put $P=XY$ and $r=\operatorname{rank}P$. In
+$\mathrm{AG}(M_n(F))$ there is an arc $X\to Y$ exactly when
+\[
+\begin{aligned}
+ &r<\operatorname{rank}X\quad\text{and}\quad
+   r<\operatorname{rank}[P\ \ Y],\\[-1pt]
+ \text{or}\quad &r<\operatorname{rank}Y\quad\text{and}\quad
+   r<\operatorname{rank}\!\begin{bmatrix}P\\X\end{bmatrix}.
+\end{aligned}
+\]
+The two displayed block matrices are respectively a horizontal and a vertical
+concatenation.
+\end{proposition}
+\begin{proof}
+The vertices of either digraph are precisely the nonzero singular matrices:
+an invertible matrix has no nonzero annihilator, and a singular matrix kills
+any map with image in its kernel. Let $U=\operatorname{im}P$. A left witness
+$T$ kills $U$ and is nonzero on each of $\operatorname{im}X$ and
+$\operatorname{im}Y$. Thus neither of these two images can be contained in
+$U$. Conversely, if neither is contained in $U$, take $T$ to be a projection
+onto a complement of $U$ along $U$. Its kernel is $U$, so it is a left witness.
+Since $U\subseteq\operatorname{im}X$ and $[P\ \ Y]$ has image
+$U+\operatorname{im}Y$, the two noncontainments are exactly the first pair of
+rank inequalities. Transposing takes a right witness for $(X,Y)$ to a left
+witness for $(Y^{\mathsf T},X^{\mathsf T})$ and conversely. Applying the first
+pair to the transposes gives the second pair.
+\end{proof}
+
+\begin{corollary}\label{cor:dimension}
+For every field $F$ and positive integer $n$, the digraphs
+$\Gamma(M_n(F))$ and $\mathrm{AG}(M_n(F))$ are equal exactly when $n\le2$.
+\end{corollary}
+\begin{proof}
+The identity witnesses every ordinary arc in the annihilator digraph. For
+$n=1$ there are no vertices. For $n=2$, any vertex has rank one, so if
+$P=XY\ne0$ then $r=1$ and neither pair of inequalities in
+Proposition~\ref{prop:ranks} can hold. This proves equality for $n=2$.
+For $n\ge3$ use the matrices $x,y,t$ of Theorem~\ref{thm:main} as $n\times n$
+matrices, with the same indices and zeros elsewhere. Both $x$ and $y$ are
+nonzero singular, are distinct, and satisfy $xy=E_{23}\ne0$. The same
+matrix-unit products show $txy=0$, $tx=E_{11}$ and $ty=E_{13}$ over $F$.
+Thus $x\to y$ belongs only to the annihilator digraph. This arc comparison
+does not use any endpoint assertion about the full matrix ring.
+\end{proof}
+
+\begin{corollary}\label{cor:nilpotents}
+Distinct nonzero nilpotents of a noncommutative ring need not be adjacent
+in its annihilator digraph, in either direction.
+\end{corollary}
+\begin{proof}
+In $M_2(F)$ take $X=E_{12}$ and $Y=E_{21}$. Their squares vanish and both
+ordered products are nonzero. Apply Corollary~\ref{cor:dimension}.
+\end{proof}
+
+\section{Semisimple Artinian rings}
+For the rest of the note let $R$ be a nonzero semisimple Artinian ring.
+By the Artin--Wedderburn theorem \cite[Chapter~1]{lam} we can write
+$R=\prod_{i=1}^{s}M_{n_i}(D_i)$, where $s,n_1,\ldots,n_s$ are positive
+integers and each $D_i$ is a division ring. View matrices as linear maps
+on right $D_i$-vector spaces. A nonzero element of $R$ is a vertex exactly
+when some component is singular. An invertible tuple has no nonzero
+annihilator, and a singular component kills a nonzero map supported in
+that component.
+
+In a single matrix factor, put $P=XY$. A left witness exists exactly when
+neither $\operatorname{im}X$ nor $\operatorname{im}Y$ is contained in
+$\operatorname{im}P$. The projection argument of
+Proposition~\ref{prop:ranks} applies to right vector spaces. A right
+witness exists exactly when $\ker P$ is contained in neither $\ker X$ nor
+$\ker Y$. Indeed, the image of a right witness lies in $\ker P$, and
+the projection onto $\ker P$ along a complement supplies a witness when
+both noncontainments hold. In particular, a nonzero $P$ with
+$\operatorname{rank}P=\operatorname{rank}X=\operatorname{rank}Y$ admits
+neither witness, since $\operatorname{im}P=\operatorname{im}X$ and
+$\ker P=\ker Y$.
+
+\begin{theorem}\label{thm:semisimple}
+The equality $\Gamma(R)=\mathrm{AG}(R)$ holds exactly when $R$ is a
+division ring, a product of two division rings, or $M_2(D)$ for a division
+ring $D$.
+\end{theorem}
+\begin{proof}
+A division ring has no vertices. In a product of two division rings, each
+vertex is supported in exactly one factor. Overlapping supports preclude
+both kinds of witness, since killing the product forces the witness to
+vanish in the common factor. Disjoint supports give ordinary arcs. In a
+single $2\times2$ factor, the two vertex matrices have rank one, so a
+nonzero product has rank one and admits neither witness by the preceding
+criterion. In all three cases the identity witnesses each ordinary arc.
+
+If $s=1$ and $n_1\ge3$, the three matrices $x,y,t$ in the proof of
+Corollary~\ref{cor:dimension} give strict inclusion, using the same matrix
+units over $D_1$. For $s\ge2$ with a factor of size $n\ge2$, use that factor
+and one other factor. Set $X=(I,0)$, $Y=(E_{11},I)$ and $T=(E_{22},I)$,
+with zero elsewhere and identity matrices of the relevant sizes. Both
+$X$ and $Y$ are vertices. Then $XY=(E_{11},0)\ne0$, $TXY=0$, and
+$TX=(E_{22},0)$ and $TY=(0,I)$ are nonzero. If every factor is a division
+ring and $s\ge3$, take $X=(1,1,0)$, $Y=(0,1,1)$ and $T=(1,0,1)$ on three
+coordinates and zero elsewhere. Once again $XY\ne0$, $TXY=0$, and both
+$TX$ and $TY$ are nonzero.
+\end{proof}
+
+The extended digraph $\Gamma_E(R)$ has the same vertices and an arc
+$X\to Y$ for distinct vertices when $X^aY^b=0$ for some positive integers
+$a,b$ with $X^a,Y^b\ne0$ \cite[Definition~2.2]{msy}.
+
+\begin{theorem}\label{thm:extended}
+The inclusion $\Gamma_E(R)\subseteq\mathrm{AG}(R)$ holds exactly when
+every $n_i\le2$ and at most one $n_i$ equals $2$.
+\end{theorem}
+\begin{proof}
+For a matrix of size at most two over a division ring, every nonzero power
+has the same kernel and image as the matrix. This is immediate for a unit.
+For rank one, factor the map as $u\varphi$, where $u$ is a nonzero column
+and $\varphi$ a nonzero right-linear functional. Its $k$th power is
+$u(\varphi(u))^{k-1}\varphi$. Hence either the square vanishes or all
+powers have that same kernel and image.
+
+Suppose $X^aY^b=0$ with $X^a,Y^b\ne0$. In every division-ring coordinate,
+at least one of $X_i,Y_i$ vanishes. If there is no size-two factor then
+$XY=0$. Otherwise let $i$ be the unique such factor. If $X_iY_i\ne0$, then
+at least one of $X_i^a,Y_i^b$ vanishes, since nonzero powers preserve the
+kernel of $X_i$ and the image of $Y_i$. If $X_i^a=0$, then $X_i^2=0$ and
+there is a division-ring coordinate $j$ with $X_j\ne0$ and $Y_j=0$. Take
+$T_i=X_i$, $T_j=1$ and zero elsewhere. Then $TXY=0$, $TX$ has a nonzero
+$j$th component and $TY$ has a nonzero $i$th component. If $Y_i^b=0$, take
+$T_i=Y_i$ and $T_j=1$ at a division-ring coordinate with $Y_j\ne0$ and
+$X_j=0$. This gives $XYT=0$, $(XT)_i\ne0$ and $(YT)_j\ne0$. The identity
+witnesses the case $XY=0$.
+
+Conversely, in a factor of size at least three, take $X=E_{13}+E_{21}$
+and $Y=E_{11}+E_{32}$, with zero in the other factors. Then
+$X^2=E_{23}$ and $Y^2=E_{11}$ are nonzero and $X^2Y^2=0$. The three
+matrices $X$, $Y$ and $XY=E_{12}+E_{21}$ have rank two in that factor, so
+neither annihilator witness exists. Finally, in two size-two factors take
+$X=(E_{12},E_{11})$ and $Y=(E_{22},E_{12})$, with zero elsewhere. Their
+nonzero squares multiply to zero. In each of the two factors, both matrices
+and their product have rank one. Any left annihilator of $XY$ kills $X$
+in every component, and any right annihilator of $XY$ kills $Y$ in every
+component. These pairs are extended arcs absent from the annihilator digraph.
+\end{proof}
+
+\section*{Proof coverage}
+The Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraEndpointPreservationRefutation.lean#L201-L206}{\texttt{MekeraEndpointPreservationRefutation.result}}
+refutes the universal endpoint assertion. The same file's
+\texttt{sinkFailure} and \texttt{sourceFailure} give the two failures in
+Theorem~\ref{thm:main}. The declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraRankIntegration.lean#L26-L37}{\texttt{MekeraRankIntegration.arc\_iff\_rank}}
+proves the block-rank characterization over fields for $n\ge2$.
+\par\noindent The declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S0/Certificates/Algebra/MekeraNilpotentAdjacencyRefutation.lean#L172-L173}{\texttt{MekeraNilpotentAdjacencyRefutation.result}}
+refutes nilpotent adjacency using the two opposite matrix units over
+$\mathbb F_2$. Corollary~\ref{cor:nilpotents} gives a written proof over
+every field. The full-matrix cutoff and the semisimple classifications have
+written proofs. The finite checks compute the arc sets of the binary monoid,
+its opposite and seven small rings over $\mathbb F_2$.
+
+\begin{thebibliography}{2}
+\bibitem{msy}
+Rasie Mekera, Defne Somer and Didem Ye\c{s}il,
+\emph{Annihilator Digraphs and Extended Zero-Divisor Digraphs of Semigroups and Rings},
+\href{https://arxiv.org/abs/2608.09243v2}{arXiv:2608.09243v2}, 11 August 2026.
+Definitions 2.1, 2.2 and 4.1, Theorem 3.3, Proposition 4.3, Remark 4.5,
+Example 6.5 and
+\href{https://arxiv.org/html/2608.09243v2#S7.p2.1}{\S7, final paragraph}.
+\bibitem{lam}
+T. Y. Lam, \emph{A First Course in Noncommutative Rings}, 2nd ed.,
+Springer, 2001, Chapter 1, Wedderburn--Artin Theory, pp. 1--47.
+\href{https://doi.org/10.1007/978-1-4419-8616-0_1}{doi:10.1007/978-1-4419-8616-0\_1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

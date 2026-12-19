@@ -1,0 +1,19 @@
+{
+  "id": "mekera-somer-yesil-endpoint-preservation",
+  "revision": 2,
+  "problem_ids": [
+    "mekera-somer-yesil-endpoint-preservation",
+    "mekera-somer-yesil-matrix-arc-ranks",
+    "mekera-somer-yesil-nilpotent-adjacency"
+  ],
+  "topic": "Endpoint preservation and comparison of zero-divisor digraphs for semisimple Artinian rings",
+  "title": "Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We answer the open endpoint question of Mekera, Somer and Yeşil (arXiv:2608.09243v2, §7, final paragraph) in the negative by giving an eight-element matrix monoid whose ordinary sink gains an outgoing arc in the annihilator digraph. Its opposite gives the corresponding source failure. For semisimple Artinian rings, the annihilator and ordinary digraphs coincide exactly for a division ring, a product of two division rings, or a single 2×2 matrix ring over a division ring. The extended zero-divisor digraph is contained in the annihilator digraph exactly when every matrix factor has size at most two and at most one has size two.",
+  "summary": "Lean declarations cover the endpoint counterexamples, the block-rank arc criterion over fields and nonadjacency of two opposite matrix units over the binary field. Written proofs give the full-matrix cutoff, nonadjacency of the two units over every field and both graph classifications for nonzero semisimple Artinian rings. Finite checks compare the arc sets of the binary monoid, its opposite and seven small binary rings.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraEndpointPreservationRefutation.lean#L201-L206"
+}

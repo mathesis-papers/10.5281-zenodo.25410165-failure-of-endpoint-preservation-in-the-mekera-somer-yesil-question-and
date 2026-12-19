@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:mekera-somer-yesil-endpoint-preservation:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8f33ecc8d0f97b418e0e7b6d73581882b07ad032",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraEndpointPreservationRefutation.lean#L201-L206"
+      },
+      "lineage": "collected:mekera-somer-yesil-endpoint-preservation:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mekera-somer-yesil-endpoint-preservation",
+      "scope": "in_scope",
+      "statement": "There is an eight-element monoid $S$ with zero and $Z(S)\\ne S$ in which a\nsink of $\\Gamma(S)$ is neither a sink nor a source of $\\mathrm{AG}(S)$.\nThere is also such a monoid in which a source of $\\Gamma(S)$ is neither a\nsink nor a source of $\\mathrm{AG}(S)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings",
+      "toolchain": null,
+      "version": 2,
+      "work": "mekera-somer-yesil-endpoint-preservation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:mekera-somer-yesil-endpoint-preservation:2:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "8f33ecc8d0f97b418e0e7b6d73581882b07ad032",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraEndpointPreservationRefutation.lean#L201-L206"
+      },
+      "lineage": "collected:mekera-somer-yesil-endpoint-preservation:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mekera-somer-yesil-endpoint-preservation",
+      "scope": "in_scope",
+      "statement": "Let $F$ be a field and $X,Y$ distinct nonzero singular $n\\times n$ matrices\nover $F$. Put $P=XY$ and $r=\\operatorname{rank}P$. In\n$\\mathrm{AG}(M_n(F))$ there is an arc $X\\to Y$ exactly when\n\\[\n\\begin{aligned}\n &r<\\operatorname{rank}X\\quad\\text{and}\\quad\n   r<\\operatorname{rank}[P\\ \\ Y],\\\\[-1pt]\n \\text{or}\\quad &r<\\operatorname{rank}Y\\quad\\text{and}\\quad\n   r<\\operatorname{rank}\\!\\begin{bmatrix}P\\\\X\\end{bmatrix}.\n\\end{aligned}\n\\]\nThe two displayed block matrices are respectively a horizontal and a vertical\nconcatenation.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings",
+      "toolchain": null,
+      "version": 2,
+      "work": "mekera-somer-yesil-endpoint-preservation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:mekera-somer-yesil-endpoint-preservation:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8f33ecc8d0f97b418e0e7b6d73581882b07ad032",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraEndpointPreservationRefutation.lean#L201-L206"
+      },
+      "lineage": "collected:mekera-somer-yesil-endpoint-preservation:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mekera-somer-yesil-endpoint-preservation",
+      "scope": "in_scope",
+      "statement": "For every field $F$ and positive integer $n$, the digraphs\n$\\Gamma(M_n(F))$ and $\\mathrm{AG}(M_n(F))$ are equal exactly when $n\\le2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings",
+      "toolchain": null,
+      "version": 2,
+      "work": "mekera-somer-yesil-endpoint-preservation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:mekera-somer-yesil-endpoint-preservation:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8f33ecc8d0f97b418e0e7b6d73581882b07ad032",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraEndpointPreservationRefutation.lean#L201-L206"
+      },
+      "lineage": "collected:mekera-somer-yesil-endpoint-preservation:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mekera-somer-yesil-endpoint-preservation",
+      "scope": "in_scope",
+      "statement": "Distinct nonzero nilpotents of a noncommutative ring need not be adjacent\nin its annihilator digraph, in either direction.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings",
+      "toolchain": null,
+      "version": 2,
+      "work": "mekera-somer-yesil-endpoint-preservation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:mekera-somer-yesil-endpoint-preservation:2:s5",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8f33ecc8d0f97b418e0e7b6d73581882b07ad032",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraEndpointPreservationRefutation.lean#L201-L206"
+      },
+      "lineage": "collected:mekera-somer-yesil-endpoint-preservation:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mekera-somer-yesil-endpoint-preservation",
+      "scope": "in_scope",
+      "statement": "The equality $\\Gamma(R)=\\mathrm{AG}(R)$ holds exactly when $R$ is a\ndivision ring, a product of two division rings, or $M_2(D)$ for a division\nring $D$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings",
+      "toolchain": null,
+      "version": 2,
+      "work": "mekera-somer-yesil-endpoint-preservation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:mekera-somer-yesil-endpoint-preservation:2:s6",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8f33ecc8d0f97b418e0e7b6d73581882b07ad032",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8f33ecc8d0f97b418e0e7b6d73581882b07ad032/D5/S3/Combinatorics/Graph/ZeroDivisor/MekeraEndpointPreservationRefutation.lean#L201-L206"
+      },
+      "lineage": "collected:mekera-somer-yesil-endpoint-preservation:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mekera-somer-yesil-endpoint-preservation",
+      "scope": "in_scope",
+      "statement": "The inclusion $\\Gamma_E(R)\\subseteq\\mathrm{AG}(R)$ holds exactly when\nevery $n_i\\le2$ and at most one $n_i$ equals $2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings",
+      "toolchain": null,
+      "version": 2,
+      "work": "mekera-somer-yesil-endpoint-preservation"
+    }
+  ]
+}
