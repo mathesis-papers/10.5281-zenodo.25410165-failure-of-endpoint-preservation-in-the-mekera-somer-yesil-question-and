@@ -5,13 +5,15 @@
 We answer the open endpoint question of Mekera, Somer and Yeşil (arXiv:2608.09243v2, §7, final paragraph) in the negative by giving an eight-element matrix monoid whose ordinary sink gains an outgoing arc in the annihilator digraph. Its opposite gives the corresponding source failure. For semisimple Artinian rings, the annihilator and ordinary digraphs coincide exactly for a division ring, a product of two division rings, or a single 2×2 matrix ring over a division ring. The extended zero-divisor digraph is contained in the annihilator digraph exactly when every matrix factor has size at most two and at most one has size two.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25410166](https://doi.org/10.5281/zenodo.25410166)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25410165](https://doi.org/10.5281/zenodo.25410165)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [mekera-somer-yesil-endpoint-preservation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mekera-somer-yesil-endpoint-preservation?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mekera-somer-yesil-endpoint-preservation?version=2
+Haobo Ma, Wenlin Zhang (2026). Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings. Mathesis, version 2. https://doi.org/10.5281/zenodo.25410166
 
 ## Statement progress
 
